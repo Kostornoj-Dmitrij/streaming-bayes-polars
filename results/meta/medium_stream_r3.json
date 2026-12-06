@@ -1,0 +1,14 @@
+﻿{
+    "mode":  "stream",
+    "oom_killed":  false,
+    "exit_code":  0,
+    "size":  "medium",
+    "label":  "medium_stream_r3",
+    "threads":  4,
+    "memory_mb":  2048,
+    "rows":  800000000,
+    "repeat":  3,
+    "status":  "ok",
+    "started_at":  "2026-12-05 18:39:38",
+    "wall_s_host":  4.04
+}

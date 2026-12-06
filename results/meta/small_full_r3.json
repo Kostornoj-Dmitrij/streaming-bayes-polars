@@ -1,0 +1,14 @@
+﻿{
+    "mode":  "full",
+    "oom_killed":  "false",
+    "exit_code":  0,
+    "size":  "small",
+    "label":  "small_full_r3",
+    "threads":  4,
+    "memory_mb":  2048,
+    "rows":  200000000,
+    "repeat":  3,
+    "status":  "ok",
+    "started_at":  "2026-12-05 18:42:37",
+    "wall_s_host":  2.11
+}

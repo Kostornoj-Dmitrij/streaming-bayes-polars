@@ -1,0 +1,14 @@
+{
+    "mode":  "full",
+    "oom_killed":  "true",
+    "exit_code":  137,
+    "size":  "medium",
+    "label":  "medium_full_r2",
+    "threads":  4,
+    "memory_mb":  2048,
+    "rows":  800000000,
+    "repeat":  2,
+    "status":  "oom",
+    "started_at":  "2026-12-05 18:42:41",
+    "wall_s_host":  1.89
+}
