@@ -1,4 +1,4 @@
-data/
+﻿data/
 __pycache__/
 *.pyc
 .idea/
@@ -6,3 +6,4 @@ __pycache__/
 *.pdf
 *.docx
 *.log
+wheels/
