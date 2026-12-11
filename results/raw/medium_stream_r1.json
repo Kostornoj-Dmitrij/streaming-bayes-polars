@@ -7,18 +7,18 @@
   "beta0": 1.0,
   "status": "ok",
   "error": null,
-  "wall_s": 2.8647421220000524,
-  "compute_s": 2.8642831899999237,
-  "rss_peak_bytes": 112427008,
-  "anon_peak_bytes": 66084864,
-  "cgroup_peak_bytes": 71266304,
+  "wall_s": 3.113863218000006,
+  "compute_s": 3.113099578999936,
+  "rss_peak_bytes": 103206912,
+  "anon_peak_bytes": 60850176,
+  "cgroup_peak_bytes": 65265664,
   "cgroup_limit_bytes": 2147483648,
-  "cgroup_current_peak_bytes": 70840320,
+  "cgroup_current_peak_bytes": 65261568,
   "versions": {
     "python": "3.12.16",
-    "polars": "1.44.2",
-    "pyarrow": "26.0.1",
-    "numpy": "2.5.5"
+    "polars": "2.1.0",
+    "pyarrow": "20.0.0",
+    "numpy": "2.2.6"
   },
   "counters": {
     "0": [
@@ -222,5 +222,5 @@
       8261791
     ]
   },
-  "mean_score": 0.19029876865002004
+  "mean_score": 0.19029876865002013
 }

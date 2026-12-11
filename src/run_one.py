@@ -27,6 +27,13 @@ def read_cgroup(path: Path):
         return None
 
 
+def _optional_version(module_name: str) -> str | None:
+    try:
+        return __import__(module_name).__version__
+    except ImportError:
+        return None
+
+
 class MemoryMonitor(threading.Thread):
     def __init__(self, interval: float = 0.02):
         super().__init__(daemon=True)
@@ -121,8 +128,8 @@ def main() -> int:
         "versions": {
             "python": sys.version.split()[0],
             "polars": __import__("polars").__version__,
-            "pyarrow": __import__("pyarrow").__version__,
-            "numpy": __import__("numpy").__version__,
+            "pyarrow": _optional_version("pyarrow"),
+            "numpy": _optional_version("numpy"),
         },
         "counters": result["counters"] if result else None,
         "mean_score": result["mean_score"] if result else None,

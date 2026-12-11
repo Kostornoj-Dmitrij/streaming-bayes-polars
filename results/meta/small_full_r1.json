@@ -1,6 +1,6 @@
 ﻿{
     "mode":  "full",
-    "oom_killed":  "false",
+    "oom_killed":  false,
     "exit_code":  0,
     "size":  "small",
     "label":  "small_full_r1",
@@ -9,6 +9,6 @@
     "rows":  200000000,
     "repeat":  1,
     "status":  "ok",
-    "started_at":  "2026-12-05 18:42:33",
-    "wall_s_host":  2.33
+    "started_at":  "2026-12-11 07:19:56",
+    "wall_s_host":  3.01
 }
